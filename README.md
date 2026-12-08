@@ -1,16 +1,16 @@
-## Salam, I'm Nasser Hussein 👋
+## Nasser Hussein
 
-**Software Engineer & Full-Stack Web Developer** — I build production web apps end to end with **React, Node.js, and TypeScript**.
-Software Engineering graduate (Nişantaşı University), currently shipping front-end features at Veribir.
+Software Engineer · Computer Engineering M.Sc. student at İTÜ
 
-### 🚀 Featured projects
-- **[3skici](https://github.com/3skici)** — Trilingual second-hand marketplace (MERN) with real-time buyer–seller messaging. Led a 3-person team.
-- **[Ghiras](https://github.com/nhussein2026/Ghiras)** — Full-stack app: React + TypeScript, Express, PostgreSQL (Drizzle ORM), end-to-end type safety with Zod.
-- **[Safha](https://safha.dev)** — Astro content platform of blogs & tutorials for Arabic developers.
-- **Open source:** [merged PR to livecodes](https://github.com/live-codes/livecodes/pull/905) — a 1,465★ code playground.
+I build full-stack TypeScript products. I work part-time at Veribir, building multilingual websites for industrial manufacturers from the interface to the backend, and I'm doing an M.Sc. in Computer Engineering at İTÜ.
 
-### 🛠️ Stack
-JavaScript · TypeScript · React · Astro · Node.js · Express · MongoDB · PostgreSQL · Tailwind CSS · Docker
+### Selected work
 
-### 📫 Reach me
-[Portfolio](https://nhussein.io) · [LinkedIn](https://linkedin.com/in/nhussein2026) · naser738nas@gmail.com
+- **[Hop](https://github.com/nhussein2026/hop)**: a self-hosted planning app for goals, habits and study. I use it every day.
+- **[Eskici](https://github.com/3skici)**: a second-hand marketplace in Arabic, English and Turkish. My B.Sc. graduation project; I led a team of three.
+- **[career-copilot](https://github.com/nhussein2026/career-copilot)**: open-source Claude Code skills for a job search that use only facts the user gives them.
+- **[Safha](https://safha.dev)**: my developer blog in Arabic, built with Astro.
+
+[LinkedIn](https://www.linkedin.com/in/nhussein2026) · nhussein2026@gmail.com
+
+More about my work on **[nhussein.io](https://nhussein.io)**.
